@@ -76,6 +76,14 @@ Then set up the [shortcut](#shortcut-setup-win--space).
 - **Preview Panel**: Side preview toggleable via `Ctrl+Y` displaying file metadata, syntax snippets, or image previews.
 - **System Themes**: Resolves system icon themes across KDE and GNOME, following the freedesktop `Inherits` chain to `hicolor`, and matches MIME types using the shared-mime-info database.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/screenshots/units.png" alt="Unit conversion" width="45%" />
+  &nbsp;
+  <img src="docs/screenshots/currency.png" alt="Currency conversion" width="45%" />
+</p>
+
 ## Keyboard Shortcuts
 
 | Shortcut | Action |
